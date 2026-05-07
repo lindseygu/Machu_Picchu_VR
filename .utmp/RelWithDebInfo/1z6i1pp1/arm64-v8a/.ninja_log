@@ -1,0 +1,10 @@
+# ninja log v5
+15	1340	7992953202126874	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	b6949563bae3be4c
+11	1360	7992953202264057	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	55e3789734fa3fb5
+8	1372	7992953202307142	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f09e55de2c4964cb
+26	1383	7992953202378944	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	1934ab6358c90100
+0	1416	7992953202911641	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	9dd129b4a363c7b
+21	1573	7992953204501831	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	342bbb830948bf8
+18	1628	7992953205046719	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	d04454e54a698704
+5	1710	7992953205809756	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	1cd44a4d7736355f
+1710	1921	7992953208058764	C:/Users/r3chu/Machu Picchu/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1z6i1pp1/obj/arm64-v8a/libgame.so	8d496ae2cc1df780
